@@ -47,6 +47,9 @@
 					</style>
 
 					<div class="button-row">
+						<a href="research.html#aimd" class="button special">aiMD Labs</a>
+						<a href="research.html#minecraft" class="button special">Minecraft Seed Searcher</a>
+						<a href="research.html#armyofdarkness" class="button special">Army of Darkness Rebuild</a>
 						<a href="research.html#tidalmark" class="button special">TidalMark</a>
 						<a href="research.html#cryptoheat" class="button special">CryptoHeat</a>
 						<a href="research.html#backtesting" class="button special">Backtesting</a>
@@ -79,8 +82,8 @@ where I gained hands-on experience with machine learning concepts and their real
 <br>
 <div style="float: right; clear: right"><img src="images/lucas-sc25.jpeg" alt="Lucas Raicu at IEEE/ACM SuperComputing/SC 2025" align=right width=700 style="display: inline-block; border: 20px solid #ffffff;"></div>
 <p>
-In the summer of 2025, I had the privilege of working with world-class researchers 
-(<a href="https://cs.uchicago.edu/people/kyle-chard/">Dr. Kyle Chard</a>, 
+In the summer of 2025, during an 8-week internship, I had the privilege of working with world-class researchers
+(<a href="https://cs.uchicago.edu/people/kyle-chard/">Dr. Kyle Chard</a>,
 <a href="https://computerscience.uchicago.edu/people/ian-foster/">Dr. Ian Foster </a>, and 
 <a href="https://www.linkedin.com/in/danielgrzenda/">Daniel Grzenda</a>) at 
 <a href="https://labs.globus.org">Globus Labs</a> within the 
@@ -92,8 +95,15 @@ I presented my research project and results at
 </p>
 <br>
 <p>
-You can find my technical reports, publications, and presentations below, along with links to the source code for my research projects on GitHub. 
-I also setup a <a href="https://scholar.google.com/citations?user=y_8euW8AAAAJ&hl=en">Google Scholar</a> profile to track my research contributions.
+In March 2026, I co-founded <a href="research.html#aimd">aiMD Labs</a>, where I work as an AI/ML engineer building tools that
+help cardiologists turn coronary images into structured clinical reports. In my free time, I have also taken on two
+systems-heavy personal projects: a high-performance <a href="research.html#minecraft">Minecraft seed searcher and game server</a>,
+and a from-scratch <a href="research.html#armyofdarkness">rebuild of a classic iOS game</a> with real-time multiplayer.
+</p>
+<br>
+<p>
+You can find my technical reports, publications, and presentations below, along with links to the source code for my research projects on GitHub.
+I also set up a <a href="https://scholar.google.com/citations?user=y_8euW8AAAAJ&hl=en">Google Scholar</a> profile to track my research contributions.
 						
 						</p>	
 						
@@ -127,7 +137,9 @@ I also setup a <a href="https://scholar.google.com/citations?user=y_8euW8AAAAJ&h
 	  <li><a href="https://github.com/lucasraicu/CRYPTEX">CRYPTEX Dataset Project</a></li>
 	  <li><a href="https://github.com/lucasraicu/backtester">Backtesting Framework</a></li>
 	  <li><a href="https://github.com/lucasraicu/smartheater">Personal Smart Heater</a></li>
-	  <li><a href="https://github.com/danielgrzenda/fountain">TidalMark Project</a></li>
+	  <li><a href="https://github.com/lucasraicu/TidalMark">TidalMark Project</a></li>
+	  <li><a href="https://github.com/lucasraicu/ArmyofDarknessDefense-public">Army of Darkness Defense Rebuild (engineering showcase)</a></li>
+	  <li><a href="https://github.com/lucasraicu/minecraft-seed-searcher">Minecraft Seed Searcher &amp; Game Server</a></li>
 	</ul>
 
 					<h3>Datasets</h3>
@@ -137,8 +149,61 @@ I also setup a <a href="https://scholar.google.com/citations?user=y_8euW8AAAAJ&h
 
 
 						<br>
+<section id="aimd">
+						<h3>aiMD Labs: AI for Coronary Imaging [2026 - Present]</h3>
+
+						<p>
+						In March 2026, I co-founded <strong>aiMD Labs Inc.</strong>, a startup based in Chicago, Illinois, where I serve as an AI/ML engineer.
+Our work focuses on helping cardiologists analyze coronary images more efficiently.
+I researched coronary anatomy and image processing methods for detecting plaque in the coronary arteries,
+and built an end-to-end pipeline that turns coronary images into structured clinical reports.
+We estimate that this pipeline saves cardiologists 50–75% of the time they would otherwise spend on each report.
+						</p>
+						</section>
+<br>
+<section id="minecraft">
+						<h3>Minecraft Seed Searcher &amp; Game Server [2026]</h3>
+
+<div style="float: left; clear: left"><img src="images/minecraft-seed-searcher.jpg" alt="Minecraft Seed Searcher dashboard" align=left width=600 style="display: inline-block; border: 20px solid #ffffff;"></div>
+
+						<p>
+						Every Minecraft world is generated from a numeric <em>seed</em>, and finding a seed with the right mix of villages, strongholds,
+ancient cities, rare biomes, and terrain is like searching for a needle in a haystack of billions of possibilities.
+I built a <strong>Minecraft Bedrock Edition seed searcher</strong> to automate that hunt.
+At its core is a multithreaded C engine parallelized with OpenMP, whose early filter discards 99.8% of seeds before any
+expensive world-generation checks, allowing it to scan up to 225,000 seeds per second.
+Around the engine, I designed a crash-safe Python/SQLite pipeline that checkpoints its progress so that long searches can resume
+after a failure, and a React dashboard (shown here) for configuring searches and exploring the best candidate worlds on an interactive map.
+To make sure the engine’s predictions were correct, I verified them against the official Bedrock Dedicated Server running in Docker.
+
+Alongside the searcher, I created a modded multiplayer Bedrock server with custom TypeScript add-ons, including an in-game economy,
+auctions, a PvP arena, and bounties, as well as bridges that integrate third-party mods.
+The source code is available on <a href="https://github.com/lucasraicu/minecraft-seed-searcher">GitHub</a>.
+						</p>
+						</section>
+<br>
+<section id="armyofdarkness">
+						<h3>Army of Darkness Defense Rebuild [2026]</h3>
+
+<div style="float: left; clear: left"><img src="images/aod-multiplayer-timing.svg" alt="Multiplayer timing diagram: the host sends state snapshots every 50 ms and the guest draws 150 ms behind the newest snapshot" align=left width=600 style="display: inline-block; border: 20px solid #ffffff;"></div>
+
+						<p>
+						<em>Army of Darkness Defense</em> was a commercial iOS game that has since been delisted from the App Store.
+Its last release was a 32-bit app capped at 60 frames per second (FPS), so it can no longer run on modern iPhones and iPads.
+I reverse-engineered how the original game worked and rebuilt it from scratch in Swift and SpriteKit as a 64-bit app
+that runs at 120 FPS on modern devices.
+I also added multiplayer: the host device is authoritative and streams state snapshots to the guest, while client-side prediction
+and interpolation hide network jitter so that both players see a smooth battle (see the diagram).
+To keep the frame rate high during the largest battles, I profiled the game and optimized its hot paths using spatial indexing
+and a shared animation geometry cache.
+Because the original game’s artwork and code belong to their rights holders, I do not distribute the game itself,
+but I published selected engineering examples and tests from the project on
+<a href="https://github.com/lucasraicu/ArmyofDarknessDefense-public">GitHub</a>.
+						</p>
+						</section>
+<br>
 <section id="tidalmark">
-												<h3>TidalMark: LSTM-Driven Forecasts for Next-Gen Water Level Monitoring [2025 - Present]</h3> 
+												<h3>TidalMark: LSTM-Driven Forecasts for Next-Gen Water Level Monitoring [2025]</h3>
 
 <!--<div style="float: right;"></div>
 <div style="float: right; clear: right"><img src="images/SmartHeater.jpeg" alt="SmartHeater" align=right width=500 border=20></div>
@@ -147,10 +212,12 @@ I also setup a <a href="https://scholar.google.com/citations?user=y_8euW8AAAAJ&h
 <div style="float: left; clear: left"><img src="images/lstm-vs-noaa.jpeg" alt="TidalMark" align=left width=600 style="display: inline-block; border: 20px solid #ffffff;"></div>
 
 						<p>	
-						In the summer of 2025, I had the privilege of working with world-class researchers 
-(<a href="https://cs.uchicago.edu/people/kyle-chard/">Dr. Kyle Chard</a> and Daniel Grzenda) 
-at the <a href="https://computerscience.uchicago.edu">University of Chicago</a> on the development of 
-neural network models to predict coastal water levels. 
+						In the summer of 2025, during an 8-week internship at <a href="https://labs.globus.org">Globus Labs</a>,
+I had the privilege of working with world-class researchers
+(<a href="https://cs.uchicago.edu/people/kyle-chard/">Dr. Kyle Chard</a>,
+<a href="https://computerscience.uchicago.edu/people/ian-foster/">Dr. Ian Foster</a>, and Daniel Grzenda)
+at the <a href="https://computerscience.uchicago.edu">University of Chicago</a> on the development of
+neural network models to predict coastal water levels.
 Accurate water-level forecasting is vital for understanding the effects of climate change and for mitigating 
 the impacts of coastal and riverine flooding. 
 Historically, such measurements have relied on sensor networks maintained by the 
@@ -159,9 +226,13 @@ producing a rich, high-fidelity dataset spanning multiple years, hundreds of sta
 (sampled every six minutes). 
 
 Our project, <strong>TidalMark</strong>, leverages Long Short-Term Memory (LSTM) networks to move beyond traditional 
-forecasting methods by capturing both temporal dynamics and spatial dependencies within these complex time-series datasets. 
-By benchmarking multiple neural network architectures, we demonstrated substantial improvements in prediction accuracy, 
-paving the way for next-generation water-level monitoring and early flood-warning systems. 
+forecasting methods by capturing both temporal dynamics and spatial dependencies within these complex time-series datasets.
+I built and tuned LSTM models on 127 million NOAA measurements from 217 stations, ran large-scale hyperparameter sweeps,
+and benchmarked them against Conv-LSTM, Wavelet, GRU, and BiLSTM architectures.
+Our models outperformed NOAA’s harmonic forecasts by up to 4.7×,
+paving the way for next-generation water-level monitoring and early flood-warning systems.
+I presented this work as a poster at <strong>SC 2025</strong> in St. Louis, and the
+<a href="https://github.com/lucasraicu/TidalMark">source code</a> is available on GitHub.
 										
 						</p>
 						</section>
@@ -226,8 +297,9 @@ capable of extracting the complete transaction history for 153 cryptocurrency tr
 The collected data was cleaned, organized, and summarized into a variety of sub-datasets with granularities ranging from yearly aggregates 
 to one-second candlestick data. To make the data accessible to others, I published a sample 
 (<a href="https://www.kaggle.com/datasets/iraicu/fine-grained-bitcoin-historical-dataset-2019-2023">4-year BTCUSDT trading pair dataset</a>) 
-on Kaggle and made the complete collection—over 350GB of CSV-formatted files—available on a publicly accessible 
-<a href="http://mystic.cs.iit.edu/datasets/">web server</a>. 
+on Kaggle, where it has drawn more than 3,200 views and 370 downloads, and made the complete collection—over 250GB
+of CSV-formatted files—available on a publicly accessible
+<a href="http://mystic.cs.iit.edu/datasets/">web server</a>.
 
 The <a href="https://github.com/lucasraicu/CRYPTEX">CRYPTEX</a> source code is open source and available on GitHub. 
 I presented this project at <strong>GCASR 2024</strong> as a <a href="CRYPTEX-GCASR24-poster.pdf">poster</a> in May 2024, 
@@ -248,7 +320,7 @@ available at <a href="https://cryptex-llm.vercel.app">https://cryptex-llm.vercel
 				<div class="inner">
 					<div class="flex">
 						<div class="copyright">
-							Lucas's Personal Website (<a href="mailto:lucas.raicu@gmail.com">lucas.raicu@gmail.com</a>) -- Copyright © 2025. All Rights Reserved
+							Lucas's Personal Website (<a href="mailto:lucas.raicu@gmail.com">lucas.raicu@gmail.com</a>) -- Copyright © 2026. All Rights Reserved
 						</div>
 						<!--
 						<ul class="icons">
