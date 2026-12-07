@@ -50,6 +50,14 @@
 					<style type="text/css">
 					.button-row {text-align: center; margin: 1.5em 0;}
 					.button-row .button.special {font-size: 16px; margin: 0.3em 0;}
+
+					/* Video thumbnails: the YouTube player loads only when a thumbnail is tapped */
+					.yt, .yt-player {display: block; width: 350px; height: 197px; margin: 0.25em auto 0; border: 0;}
+					.yt {position: relative; background: #000; cursor: pointer;}
+					.yt img {display: block; width: 100%; height: 100%; object-fit: cover;}
+					.yt::before {content: ""; position: absolute; left: 50%; top: 50%; width: 68px; height: 48px; margin: -24px 0 0 -34px; border-radius: 12px; background: rgba(0, 0, 0, 0.7); transition: background 0.2s;}
+					.yt::after {content: ""; position: absolute; left: 50%; top: 50%; margin: -10px 0 0 -7px; border-style: solid; border-width: 10px 0 10px 18px; border-color: transparent transparent transparent #fff;}
+					.yt:hover::before, .yt:focus::before {background: rgba(204, 0, 0, 0.9);}
 					</style>
 
 					<div class="button-row">
@@ -92,47 +100,47 @@ Check out their YouTube channels!
 
 	<table>
 		<tr>
-		<td>2026<iframe width="350" src="https://www.youtube.com/embed/X2hXlXfwKU0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2026<iframe width="350" src="https://www.youtube.com/embed/2M3B3yPA0_U" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/9VTF_n-zqfY?si=lADiAZxKkhx4S4WT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2026<a class="yt" href="https://www.youtube.com/watch?v=X2hXlXfwKU0" data-id="X2hXlXfwKU0" aria-label="Play video"><img src="https://i.ytimg.com/vi/X2hXlXfwKU0/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2026<a class="yt" href="https://www.youtube.com/watch?v=2M3B3yPA0_U" data-id="2M3B3yPA0_U" aria-label="Play video"><img src="https://i.ytimg.com/vi/2M3B3yPA0_U/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=9VTF_n-zqfY" data-id="9VTF_n-zqfY" aria-label="Play video"><img src="https://i.ytimg.com/vi/9VTF_n-zqfY/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/A8-R3pGcQJM?si=gabc1aj7B8kAl8-n" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/FOh8XVjn_qQ?si=rDctCD475gdyVL9W" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/tL0MYWehQlo?si=lWcO2IzzBzmlQImv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=A8-R3pGcQJM" data-id="A8-R3pGcQJM" aria-label="Play video"><img src="https://i.ytimg.com/vi/A8-R3pGcQJM/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=FOh8XVjn_qQ" data-id="FOh8XVjn_qQ" aria-label="Play video"><img src="https://i.ytimg.com/vi/FOh8XVjn_qQ/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=tL0MYWehQlo" data-id="tL0MYWehQlo" aria-label="Play video"><img src="https://i.ytimg.com/vi/tL0MYWehQlo/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/pmqxEhAPxf4?si=fISn0Ns-D6W4aYXb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/dsVN81S749s?si=34QsZc9q_xlkp6lJ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/Zc3NWb92SF0?si=XNGOjob7DcOFI6bt&amp;start=1204" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=pmqxEhAPxf4" data-id="pmqxEhAPxf4" aria-label="Play video"><img src="https://i.ytimg.com/vi/pmqxEhAPxf4/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=dsVN81S749s" data-id="dsVN81S749s" aria-label="Play video"><img src="https://i.ytimg.com/vi/dsVN81S749s/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=Zc3NWb92SF0&amp;t=1204s" data-id="Zc3NWb92SF0" data-start="1204" aria-label="Play video"><img src="https://i.ytimg.com/vi/Zc3NWb92SF0/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/aCBMFWrsAII?si=d4qu61hbmZnSo4LH" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/r6fF7W6TCMQ?si=nUFsj1AZbjYUmi77" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/rJGa7YBZCO0?si=WCRDgNgMlwB6GfXU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=aCBMFWrsAII" data-id="aCBMFWrsAII" aria-label="Play video"><img src="https://i.ytimg.com/vi/aCBMFWrsAII/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=r6fF7W6TCMQ" data-id="r6fF7W6TCMQ" aria-label="Play video"><img src="https://i.ytimg.com/vi/r6fF7W6TCMQ/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=rJGa7YBZCO0" data-id="rJGa7YBZCO0" aria-label="Play video"><img src="https://i.ytimg.com/vi/rJGa7YBZCO0/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2023<iframe width="350" src="https://www.youtube.com/embed/NwifbVoYpi0?si=APiG1BEpz42DWSq3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
-		<td>2023<iframe width="350" src="https://www.youtube.com/embed/yU1N8yUaGfc?si=XLU_w9mza9xtA96F" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
-		<td>2023<iframe width="350" src="https://www.youtube.com/embed/gib9D3KAVes" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
+		<td>2023<a class="yt" href="https://www.youtube.com/watch?v=NwifbVoYpi0" data-id="NwifbVoYpi0" aria-label="Play video"><img src="https://i.ytimg.com/vi/NwifbVoYpi0/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2023<a class="yt" href="https://www.youtube.com/watch?v=yU1N8yUaGfc" data-id="yU1N8yUaGfc" aria-label="Play video"><img src="https://i.ytimg.com/vi/yU1N8yUaGfc/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2023<a class="yt" href="https://www.youtube.com/watch?v=gib9D3KAVes" data-id="gib9D3KAVes" aria-label="Play video"><img src="https://i.ytimg.com/vi/gib9D3KAVes/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2023<iframe width="350" src="https://www.youtube.com/embed/D1lLXophRyo?si=ZIfqfqrxMwUQxLJT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2022<iframe width="350" src="https://www.youtube.com/embed/Rl5qwSz9KTw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
-		<td>2022<iframe width="350" src="https://www.youtube.com/embed/8MLIZW7yvsI?si=tKrvy-7mKWDWTGh0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2023<a class="yt" href="https://www.youtube.com/watch?v=D1lLXophRyo" data-id="D1lLXophRyo" aria-label="Play video"><img src="https://i.ytimg.com/vi/D1lLXophRyo/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2022<a class="yt" href="https://www.youtube.com/watch?v=Rl5qwSz9KTw" data-id="Rl5qwSz9KTw" aria-label="Play video"><img src="https://i.ytimg.com/vi/Rl5qwSz9KTw/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2022<a class="yt" href="https://www.youtube.com/watch?v=8MLIZW7yvsI" data-id="8MLIZW7yvsI" aria-label="Play video"><img src="https://i.ytimg.com/vi/8MLIZW7yvsI/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2022<iframe width="350" src="https://www.youtube.com/embed/f2AbYRQadFY?si=ROtx1xPRQNVBZJYz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2020<iframe width="350" src="https://www.youtube.com/embed/nEjg_YVdgJY?si=HsVVhKOTRd5B4TXk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2019<iframe width="350" src="https://www.youtube.com/embed/z_86oOv7z2U?si=UOa_l7DoQo5JOSY7&amp;start=651" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2022<a class="yt" href="https://www.youtube.com/watch?v=f2AbYRQadFY" data-id="f2AbYRQadFY" aria-label="Play video"><img src="https://i.ytimg.com/vi/f2AbYRQadFY/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2020<a class="yt" href="https://www.youtube.com/watch?v=nEjg_YVdgJY" data-id="nEjg_YVdgJY" aria-label="Play video"><img src="https://i.ytimg.com/vi/nEjg_YVdgJY/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2019<a class="yt" href="https://www.youtube.com/watch?v=z_86oOv7z2U&amp;t=651s" data-id="z_86oOv7z2U" data-start="651" aria-label="Play video"><img src="https://i.ytimg.com/vi/z_86oOv7z2U/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2019<iframe width="350" src="https://www.youtube.com/embed/nabaPE-MbQ8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
-		<td>2018<iframe width="350" src="https://www.youtube.com/embed/onEormOiBdA?si=BzsfFFosFDnaGoVV" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2017<iframe width="350" src="https://www.youtube.com/embed/2Z2tfnuIMLo?si=QRE6Vw1L1Hc_ChSL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2019<a class="yt" href="https://www.youtube.com/watch?v=nabaPE-MbQ8" data-id="nabaPE-MbQ8" aria-label="Play video"><img src="https://i.ytimg.com/vi/nabaPE-MbQ8/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2018<a class="yt" href="https://www.youtube.com/watch?v=onEormOiBdA" data-id="onEormOiBdA" aria-label="Play video"><img src="https://i.ytimg.com/vi/onEormOiBdA/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2017<a class="yt" href="https://www.youtube.com/watch?v=2Z2tfnuIMLo" data-id="2Z2tfnuIMLo" aria-label="Play video"><img src="https://i.ytimg.com/vi/2Z2tfnuIMLo/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 		<tr>
-		<td>2016<iframe width="350" src="https://www.youtube.com/embed/7AJ735Xoer0?si=XxQbEW4hMxAxND-Z" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2016<a class="yt" href="https://www.youtube.com/watch?v=7AJ735Xoer0" data-id="7AJ735Xoer0" aria-label="Play video"><img src="https://i.ytimg.com/vi/7AJ735Xoer0/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	  </tr>
 
 	</table>
@@ -156,17 +164,17 @@ including some of my earliest recordings, dating back to when I was just ten yea
 
 <table>
 	<tr>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/YSRz9BrjpqU?si=1X1UAF7pqZ5F2kMK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/qzr05ATl13c?si=MWDZhKxlAaQ51mx9" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2023<iframe width="350" src="https://www.youtube.com/embed/0zsS_HLxRsM?si=Y84TWUb8p9hZqxzK" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=YSRz9BrjpqU" data-id="YSRz9BrjpqU" aria-label="Play video"><img src="https://i.ytimg.com/vi/YSRz9BrjpqU/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=qzr05ATl13c" data-id="qzr05ATl13c" aria-label="Play video"><img src="https://i.ytimg.com/vi/qzr05ATl13c/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2023<a class="yt" href="https://www.youtube.com/watch?v=0zsS_HLxRsM" data-id="0zsS_HLxRsM" aria-label="Play video"><img src="https://i.ytimg.com/vi/0zsS_HLxRsM/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	</tr>
 	<tr>
-		<td>2021<iframe width="350" src="https://www.youtube.com/embed/8nlDU0JAzNA?si=vVJFidPPSNEYovwo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2020<iframe width="350" src="https://www.youtube.com/embed/Zsjy_LGZPbI?si=Z4ZgswmGBGjgpD2i" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2019<iframe width="350" src="https://www.youtube.com/embed/z_86oOv7z2U?si=AEG_VxfgMO2Na579&amp;start=671" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2021<a class="yt" href="https://www.youtube.com/watch?v=8nlDU0JAzNA" data-id="8nlDU0JAzNA" aria-label="Play video"><img src="https://i.ytimg.com/vi/8nlDU0JAzNA/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2020<a class="yt" href="https://www.youtube.com/watch?v=Zsjy_LGZPbI" data-id="Zsjy_LGZPbI" aria-label="Play video"><img src="https://i.ytimg.com/vi/Zsjy_LGZPbI/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2019<a class="yt" href="https://www.youtube.com/watch?v=z_86oOv7z2U&amp;t=671s" data-id="z_86oOv7z2U" data-start="671" aria-label="Play video"><img src="https://i.ytimg.com/vi/z_86oOv7z2U/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	</tr>
 	<tr>
-		<td>2018<iframe width="350" src="https://www.youtube.com/embed/eeGXg-Deahw?si=VsQ6YuEdaTYQ51zn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2018<a class="yt" href="https://www.youtube.com/watch?v=eeGXg-Deahw" data-id="eeGXg-Deahw" aria-label="Play video"><img src="https://i.ytimg.com/vi/eeGXg-Deahw/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	</tr>
 </table>
 </section>
@@ -181,7 +189,7 @@ continuing a musical journey that began when I was five years old.
 
 <table style="table-layout: fixed;">
 	<tr>
-		<td>2026<br><iframe width="350" src="https://www.youtube.com/embed/ZPNzr9nDkCY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2026<a class="yt" href="https://www.youtube.com/watch?v=ZPNzr9nDkCY" data-id="ZPNzr9nDkCY" aria-label="Play video"><img src="https://i.ytimg.com/vi/ZPNzr9nDkCY/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 		<td></td>
 		<td></td>
 	</tr>
@@ -199,17 +207,17 @@ Comprising more than 150 members, the orchestra features a full complement of st
 
 <table>
 	<tr>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/lOq1ETg0C7Q?si=U4t71teLk5jJBDJR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/whFHY8vF3p8?si=cixeLC0z_dl8Emcv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/F6aTLZqeP08?si=6oUPtEpAvHV1qaLY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=lOq1ETg0C7Q" data-id="lOq1ETg0C7Q" aria-label="Play video"><img src="https://i.ytimg.com/vi/lOq1ETg0C7Q/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=whFHY8vF3p8" data-id="whFHY8vF3p8" aria-label="Play video"><img src="https://i.ytimg.com/vi/whFHY8vF3p8/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=F6aTLZqeP08" data-id="F6aTLZqeP08" aria-label="Play video"><img src="https://i.ytimg.com/vi/F6aTLZqeP08/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	</tr>
 	<tr>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/cT8Vd_Sk8UA?si=411JOzTkHyJoKh1c" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/dPWRS7YDtDE?si=-BKW19PU2Kloo4tG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2023<iframe width="350" src="https://www.youtube.com/embed/tYvM1JjJcHk?si=uLJpG_e73RqbMHEA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=cT8Vd_Sk8UA" data-id="cT8Vd_Sk8UA" aria-label="Play video"><img src="https://i.ytimg.com/vi/cT8Vd_Sk8UA/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=dPWRS7YDtDE" data-id="dPWRS7YDtDE" aria-label="Play video"><img src="https://i.ytimg.com/vi/dPWRS7YDtDE/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
+		<td>2023<a class="yt" href="https://www.youtube.com/watch?v=tYvM1JjJcHk" data-id="tYvM1JjJcHk" aria-label="Play video"><img src="https://i.ytimg.com/vi/tYvM1JjJcHk/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	</tr>
 	<tr>
-		<td>2022<iframe width="350" src="https://www.youtube.com/embed/OUrHNTx45J4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></td>
+		<td>2022<a class="yt" href="https://www.youtube.com/watch?v=OUrHNTx45J4" data-id="OUrHNTx45J4" aria-label="Play video"><img src="https://i.ytimg.com/vi/OUrHNTx45J4/hqdefault.jpg" alt="Play video" loading="lazy"></a></td>
 	</tr>
 </table>
 
@@ -222,18 +230,18 @@ I performed in the Glenbrook South Variety Show all four years of high school. M
 </p>
 <table>
 	<tr>
-		<td>2026<iframe width="350" src="https://www.youtube.com/embed/X2hXlXfwKU0" title="They Don’t Care About Us" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2026<iframe width="350" src="https://www.youtube.com/embed/2M3B3yPA0_U" title="Livin’ la Vida Loca" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/pmqxEhAPxf4" title="Por una Cabeza" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2026<a class="yt" href="https://www.youtube.com/watch?v=X2hXlXfwKU0" data-id="X2hXlXfwKU0" aria-label="Play video: They Don’t Care About Us"><img src="https://i.ytimg.com/vi/X2hXlXfwKU0/hqdefault.jpg" alt="Play video: They Don’t Care About Us" loading="lazy"></a></td>
+		<td>2026<a class="yt" href="https://www.youtube.com/watch?v=2M3B3yPA0_U" data-id="2M3B3yPA0_U" aria-label="Play video: Livin’ la Vida Loca"><img src="https://i.ytimg.com/vi/2M3B3yPA0_U/hqdefault.jpg" alt="Play video: Livin’ la Vida Loca" loading="lazy"></a></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=pmqxEhAPxf4" data-id="pmqxEhAPxf4" aria-label="Play video: Por una Cabeza"><img src="https://i.ytimg.com/vi/pmqxEhAPxf4/hqdefault.jpg" alt="Play video: Por una Cabeza" loading="lazy"></a></td>
 	</tr>
 	<tr>
-		<td>2025<iframe width="350" src="https://www.youtube.com/embed/tL0MYWehQlo" title="Viva la Vida" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/rJGa7YBZCO0" title="Survivor" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/aCBMFWrsAII" title="Tico Tico" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2025<a class="yt" href="https://www.youtube.com/watch?v=tL0MYWehQlo" data-id="tL0MYWehQlo" aria-label="Play video: Viva la Vida"><img src="https://i.ytimg.com/vi/tL0MYWehQlo/hqdefault.jpg" alt="Play video: Viva la Vida" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=rJGa7YBZCO0" data-id="rJGa7YBZCO0" aria-label="Play video: Survivor"><img src="https://i.ytimg.com/vi/rJGa7YBZCO0/hqdefault.jpg" alt="Play video: Survivor" loading="lazy"></a></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=aCBMFWrsAII" data-id="aCBMFWrsAII" aria-label="Play video: Tico Tico"><img src="https://i.ytimg.com/vi/aCBMFWrsAII/hqdefault.jpg" alt="Play video: Tico Tico" loading="lazy"></a></td>
 	</tr>
 	<tr>
-		<td>2024<iframe width="350" src="https://www.youtube.com/embed/r6fF7W6TCMQ" title="Concerto for Four Violins" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
-		<td>2023<iframe width="350" src="https://www.youtube.com/embed/gib9D3KAVes" title="Pirates of the Caribbean" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></td>
+		<td>2024<a class="yt" href="https://www.youtube.com/watch?v=r6fF7W6TCMQ" data-id="r6fF7W6TCMQ" aria-label="Play video: Concerto for Four Violins"><img src="https://i.ytimg.com/vi/r6fF7W6TCMQ/hqdefault.jpg" alt="Play video: Concerto for Four Violins" loading="lazy"></a></td>
+		<td>2023<a class="yt" href="https://www.youtube.com/watch?v=gib9D3KAVes" data-id="gib9D3KAVes" aria-label="Play video: Pirates of the Caribbean"><img src="https://i.ytimg.com/vi/gib9D3KAVes/hqdefault.jpg" alt="Play video: Pirates of the Caribbean" loading="lazy"></a></td>
 	</tr>
 </table>
 
@@ -286,6 +294,31 @@ I estimate that more than 500 attendees have partaken in our performances to dat
 			<script src="assets/js/skel.min.js"></script>
 			<script src="assets/js/util.js"></script>
 			<script src="assets/js/main.js"></script>
+			<script>
+				// Swap a tapped thumbnail for the YouTube player. Only one player exists at a time:
+				// opening a new video turns the previous one back into its thumbnail, which keeps
+				// memory low enough for phones.
+				(function () {
+					var active = null;
+					document.addEventListener('click', function (e) {
+						var link = e.target.closest ? e.target.closest('a.yt') : null;
+						if (!link) return;
+						e.preventDefault();
+						if (active) active.player.parentNode.replaceChild(active.link, active.player);
+						var src = 'https://www.youtube.com/embed/' + link.getAttribute('data-id') + '?autoplay=1';
+						if (link.getAttribute('data-start')) src += '&start=' + link.getAttribute('data-start');
+						var player = document.createElement('iframe');
+						player.className = 'yt-player';
+						player.src = src;
+						player.title = link.getAttribute('aria-label').replace(/^Play video:?\s*/, '') || 'YouTube video player';
+						player.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+						player.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+						player.setAttribute('allowfullscreen', '');
+						link.parentNode.replaceChild(player, link);
+						active = { link: link, player: player };
+					});
+				})();
+			</script>
 
 	</body>
 </html>
